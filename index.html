@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coding Hub</title>
+
+<style>
+
+body{
+background:#0f172a;
+color:white;
+font-family:Arial;
+margin:0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:15px 30px;
+background:#020617;
+}
+
+.container{
+width:90%;
+margin:auto;
+margin-top:20px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+margin-bottom:20px;
+border-radius:10px;
+}
+
+.code{
+background:black;
+color:#00ff9c;
+padding:15px;
+border-radius:5px;
+overflow:auto;
+}
+
+button{
+margin-top:10px;
+padding:8px 15px;
+border:none;
+background:#3b82f6;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<h2>💻 Coding Hub</h2>
+</nav>
+
+<div class="container">
+
+<!-- 1 -->
+<div class="card">
+<h3>HTML Heading</h3>
+<pre class="code" id="c1">&lt;h1&gt;Hello World&lt;/h1&gt;</pre>
+<button onclick="copyCode('c1')">Copy</button>
+</div>
+
+<!-- 2 -->
+<div class="card">
+<h3>HTML Paragraph</h3>
+<pre class="code" id="c2">&lt;p&gt;This is paragraph&lt;/p&gt;</pre>
+<button onclick="copyCode('c2')">Copy</button>
+</div>
+
+<!-- 3 -->
+<div class="card">
+<h3>HTML Image</h3>
+<pre class="code" id="c3">&lt;img src="image.jpg" width="200"&gt;</pre>
+<button onclick="copyCode('c3')">Copy</button>
+</div>
+
+<!-- 4 -->
+<div class="card">
+<h3>HTML Link</h3>
+<pre class="code" id="c4">&lt;a href="https://google.com"&gt;Visit Google&lt;/a&gt;</pre>
+<button onclick="copyCode('c4')">Copy</button>
+</div>
+
+<!-- 5 -->
+<div class="card">
+<h3>HTML Button</h3>
+<pre class="code" id="c5">&lt;button&gt;Click Me&lt;/button&gt;</pre>
+<button onclick="copyCode('c5')">Copy</button>
+</div>
+
+<!-- 6 -->
+<div class="card">
+<h3>CSS Center Div</h3>
+<pre class="code" id="c6">
+div{
+display:flex;
+justify-content:center;
+align-items:center;
+}
+</pre>
+<button onclick="copyCode('c6')">Copy</button>
+</div>
+
+<!-- 7 -->
+<div class="card">
+<h3>CSS Background</h3>
+<pre class="code" id="c7">
+body{
+background:blue;
+}
+</pre>
+<button onclick="copyCode('c7')">Copy</button>
+</div>
+
+<!-- 8 -->
+<div class="card">
+<h3>CSS Border</h3>
+<pre class="code" id="c8">
+div{
+border:2px solid black;
+}
+</pre>
+<button onclick="copyCode('c8')">Copy</button>
+</div>
+
+<!-- 9 -->
+<div class="card">
+<h3>CSS Shadow</h3>
+<pre class="code" id="c9">
+box-shadow:0 0 10px black;
+</pre>
+<button onclick="copyCode('c9')">Copy</button>
+</div>
+
+<!-- 10 -->
+<div class="card">
+<h3>CSS Hover</h3>
+<pre class="code" id="c10">
+button:hover{
+background:red;
+}
+</pre>
+<button onclick="copyCode('c10')">Copy</button>
+</div>
+
+<!-- 11 -->
+<div class="card">
+<h3>JavaScript Alert</h3>
+<pre class="code" id="c11">
+alert("Hello World");
+</pre>
+<button onclick="copyCode('c11')">Copy</button>
+</div>
+
+<!-- 12 -->
+<div class="card">
+<h3>JavaScript Console</h3>
+<pre class="code" id="c12">
+console.log("Hello");
+</pre>
+<button onclick="copyCode('c12')">Copy</button>
+</div>
+
+<!-- 13 -->
+<div class="card">
+<h3>JavaScript Function</h3>
+<pre class="code" id="c13">
+function hello(){
+alert("Hi");
+}
+</pre>
+<button onclick="copyCode('c13')">Copy</button>
+</div>
+
+<!-- 14 -->
+<div class="card">
+<h3>JavaScript Button Click</h3>
+<pre class="code" id="c14">
+document.getElementById("btn").onclick=function(){
+alert("Clicked");
+}
+</pre>
+<button onclick="copyCode('c14')">Copy</button>
+</div>
+
+<!-- 15 -->
+<div class="card">
+<h3>JavaScript Change Text</h3>
+<pre class="code" id="c15">
+document.getElementById("demo").innerHTML="Hello";
+</pre>
+<button onclick="copyCode('c15')">Copy</button>
+</div>
+
+<!-- 16 -->
+<div class="card">
+<h3>Input Field</h3>
+<pre class="code" id="c16">
+&lt;input type="text" placeholder="Enter name"&gt;
+</pre>
+<button onclick="copyCode('c16')">Copy</button>
+</div>
+
+<!-- 17 -->
+<div class="card">
+<h3>HTML List</h3>
+<pre class="code" id="c17">
+&lt;ul&gt;
+&lt;li&gt;Item&lt;/li&gt;
+&lt;/ul&gt;
+</pre>
+<button onclick="copyCode('c17')">Copy</button>
+</div>
+
+<!-- 18 -->
+<div class="card">
+<h3>HTML Table</h3>
+<pre class="code" id="c18">
+&lt;table&gt;
+&lt;tr&gt;&lt;td&gt;Data&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+</pre>
+<button onclick="copyCode('c18')">Copy</button>
+</div>
+
+<!-- 19 -->
+<div class="card">
+<h3>CSS Font Size</h3>
+<pre class="code" id="c19">
+p{
+font-size:20px;
+}
+</pre>
+<button onclick="copyCode('c19')">Copy</button>
+</div>
+
+<!-- 20 -->
+<div class="card">
+<h3>JavaScript Date</h3>
+<pre class="code" id="c20">
+let d=new Date();
+console.log(d);
+</pre>
+<button onclick="copyCode('c20')">Copy</button>
+</div>
+
+</div>
+
+<script>
+
+function copyCode(id){
+let text=document.getElementById(id).innerText
+navigator.clipboard.writeText(text)
+alert("Code Copied ✅")
+}
+
+</script>
+
+</body>
+</html>
